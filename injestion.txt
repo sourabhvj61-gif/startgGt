@@ -4,4 +4,6 @@ another modification
 added byt switch_svj_1
 hello svj
 
+merge svj1
+
 conflict
